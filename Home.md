@@ -1,1 +1,8 @@
-Welcome to the m97.co wiki!
+Hello. My name is Ryan. My passions lie at the intersection of aesthetics, engineering, and business. This is where I document my work.
+
+- [Work](http://ryansrich.com/work)
+- [About]()
+- [Writing]()
+- [Github](http://github.com/rr1000)
+- [Twitter](http://twitter.com/_ryanSrich)
+- [Dribbble](http://dribbble.com/ryanSrich)
